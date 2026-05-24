@@ -1,0 +1,80 @@
+<div class="dashboard-container">
+
+  <div class="top-bar">
+
+  <div>
+    <h1>Access Management Dashboard</h1>
+    <p>Welcome back, {{ user?.username }}</p>
+  </div>
+
+  <button (click)="logout()">
+    Logout
+  </button>
+
+</div>
+  <div class="user-card">
+<button
+  *ngIf="user?.role === 'Admin'"
+  routerLink="/admin">
+
+  Go To Admin Panel
+
+</button>
+
+    <h3>User Details</h3>
+
+    <p><strong>Username:</strong> {{ user?.username }}</p>
+
+    <p>
+  <strong>Role:</strong>
+
+  <span
+    class="role-badge"
+    [ngClass]="{
+      'admin-badge': user?.role === 'Admin',
+      'user-badge': user?.role === 'General User'
+    }">
+
+    {{ user?.role }}
+
+  </span>
+
+</p>
+  </div>
+
+  <div class="records-section">
+
+    <h3>User Records</h3>
+
+    <div *ngIf="isLoading" class="loading-text">
+  Loading records, please wait...
+</div>
+    <table *ngIf="!isLoading">
+
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Access</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let record of records">
+
+          <td>{{ record.id }}</td>
+          <td>{{ record.name }}</td>
+          <td>{{ record.access }}</td>
+          <td>{{ record.status }}</td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>

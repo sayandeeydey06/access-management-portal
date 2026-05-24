@@ -1,0 +1,72 @@
+<div class="admin-container">
+
+  <div class="admin-header">
+
+  <div>
+    <h1>Admin User Management</h1>
+    <p>Manage system users and roles</p>
+  </div>
+
+  <button routerLink="/dashboard">
+    Back To Dashboard
+  </button>
+
+</div>
+
+  <div class="form-section">
+
+    <input
+      type="text"
+      placeholder="Username"
+      [(ngModel)]="newUsername">
+
+    <select [(ngModel)]="newRole">
+
+      <option value="">Select Role</option>
+
+      <option value="Admin">
+        Admin
+      </option>
+
+      <option value="General User">
+        General User
+      </option>
+
+    </select>
+
+    <button (click)="addUser()">
+      Add User
+    </button>
+
+  </div>
+
+  <table>
+
+    <thead>
+      <tr>
+        <th>Username</th>
+        <th>Role</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr *ngFor="let user of users; let i = index">
+
+        <td>{{ user.username }}</td>
+        <td>{{ user.role }}</td>
+
+        <td>
+          <button (click)="deleteUser(i)">
+            Delete
+          </button>
+        </td>
+
+      </tr>
+
+    </tbody>
+
+  </table>
+
+</div>

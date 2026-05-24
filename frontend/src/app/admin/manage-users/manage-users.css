@@ -1,0 +1,63 @@
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.admin-header h1 {
+  margin: 0;
+  color: #1976d2;
+}
+
+.admin-header p {
+  margin-top: 5px;
+  color: #666;
+}
+
+.admin-header button {
+  padding: 10px 16px;
+  border: none;
+  background: #1976d2;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.admin-container {
+  padding: 40px;
+  background: #f4f7fc;
+  min-height: 100vh;
+}
+
+.form-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input,
+select {
+  padding: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+th {
+  background: #1976d2;
+  color: white;
+}

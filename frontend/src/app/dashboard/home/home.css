@@ -1,0 +1,90 @@
+.dashboard-container {
+  padding: 40px;
+  background: #f4f7fc;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.top-bar h1 {
+  margin: 0;
+  color: #1976d2;
+}
+
+.top-bar p {
+  margin-top: 5px;
+  color: #666;
+}
+
+.top-bar button {
+  padding: 10px 18px;
+  border: none;
+  background: #1976d2;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.top-bar button:hover {
+  background: #1259a7;
+}
+
+.user-card,
+.records-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.role-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 13px;
+  margin-left: 10px;
+}
+
+.admin-badge {
+  background: #d32f2f;
+}
+
+.user-badge {
+  background: #1976d2;
+}
+
+.loading-text {
+  padding: 20px;
+  color: #1976d2;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  border: 1px solid #e0e0e0;
+  padding: 14px;
+  text-align: left;
+}
+
+th {
+  background: #1976d2;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
